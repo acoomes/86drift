@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: '86 Drift',
     description: 'A small studio that builds and runs focused software products.',
   },
@@ -68,6 +68,7 @@ export default function RootLayout({
                   className="hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 dark:focus-visible:outline-neutral-100"
                 >
                   Andrew Coomes
+                  <span className="sr-only"> (opens in a new tab)</span>
                 </a>
               </div>
             </div>
